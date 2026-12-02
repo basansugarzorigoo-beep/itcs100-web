@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320">
+<rect x="12" y="12" width="396" height="296" rx="28" fill="#e7f3fb"/>
+<circle cx="210" cy="153" r="100" fill="#2676b8"/>
+<path d="M145 112c20-25 37-28 52-18l-8 27-30 8zm78-42 31 15-8 25-28-5zm-80 92 34-12 21 21-12 42-31-10zm83 24 29-13 24 19-18 31-32-7z" fill="#8ed0a7"/>
+<g fill="none" stroke="#17324d" stroke-width="5" stroke-linecap="round">
+<path d="M83 75 145 108M275 83l62-24M91 235l69-42M263 216l69 42"/>
+</g>
+<g fill="#fff" stroke="#2676b8" stroke-width="5">
+<circle cx="78" cy="72" r="15"/><circle cx="343" cy="55" r="15"/>
+<circle cx="82" cy="240" r="15"/><circle cx="338" cy="263" r="15"/>
+</g>
+<text x="210" y="290" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold" fill="#17324d">WORLD WIDE WEB</text>
+</svg>
